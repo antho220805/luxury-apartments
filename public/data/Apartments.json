@@ -1,0 +1,350 @@
+[
+    {
+        "id": 1,
+        "name": "Casa Inteligente",
+        "location": "Escazú",
+        "price": 320000,
+        "image": "/images/apartamento-1.jpg",
+        "description": "Casa Inteligente de dos plantas con terraza grande, cocina con muebles empotrados.",
+        "bedrooms": 3,
+        "bathrooms": 2.5,
+        "area": 164,
+        "amenities": [
+            "Piscina",
+            "Gimnasio",
+            "Casa Club",
+            "Seguridad 24 horas",
+            "Parqueo doble"
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Casa",
+        "location": "Escazú",
+        "price": 520000,
+        "image": "/images/apartamento-2.jpg",
+        "description": "Casa de dos plantas con jardin grande, cocina isla y area BBQ.",
+        "bedrooms": 4,
+        "bathrooms": 3.5,
+        "area": 540,
+        "amenities": [
+            "Centrico",
+            "Rancho BBQ",
+            "Vista a las montañas",
+            "Seguridad 24 horas",
+            "Parqueo doble"
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Casa Panoramica",
+        "location": "Escazú",
+        "price": 695000,
+        "image": "/images/apartamento-3.jpg",
+        "description": "Casa con vista panoramica con 3 niveles.",
+        "bedrooms": 3,
+        "bathrooms": 3.5,
+        "area": 389,
+        "amenities": [
+            "Piscina",
+            "Gimnasio",
+            "Cancha",
+            "Seguridad 24 horas",
+            "Parqueo doble"
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Penthouse",
+        "location": "Escazú",
+        "price": 696300,
+        "image": "/images/apartamento-4.jpg",
+        "description": "Penthouse con lounge interior, terrazas y Areas BBQ.",
+        "bedrooms": 3,
+        "bathrooms": 2.5,
+        "area": 272,
+        "amenities": [
+            "Piscina",
+            "Gimnasio",
+            "Vista a las montañas",
+            "Parqueo doble"
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Casa de Montaña",
+        "location": "Escazú",
+        "price": 595000,
+        "image": "/images/apartamento-5.jpg",
+        "description": "Casa en las  montañas segregada en dos lotes, con otra casa destinada a invitados.",
+        "bedrooms": 3,
+        "bathrooms": 2.5,
+        "area": 2115,
+        "amenities": [
+            "Terraza",
+            "Area Verde",
+            "Bodega",
+            "Parqueo amplio"
+        ]
+    },
+    {
+        "id": 6,
+        "name": "Casa Moderna",
+        "location": "Carrillo",
+        "price": 1480000,
+        "image": "/images/apartamento-6.jpg",
+        "description": "Casa de dos plantas a estrenar con vistas espectaculares al Golfo.",
+        "bedrooms": 3,
+        "bathrooms": 3,
+        "area": 481,
+        "amenities": [
+            "Piscina",
+            "Jacuzzi",
+            "Terraza",
+            "Vista al oceano",
+            "Parqueo triple"
+        ]
+    },
+    {
+        "id": 7,
+        "name": "Hotel Boutique",
+        "location": "Hojancha",
+        "price": 680000,
+        "image": "/images/apartamento-7.jpg",
+        "description": "Hotel Boutique de oportunidad con piscina centras y areas sociales.",
+        "bedrooms": 7,
+        "bathrooms": 7.5,
+        "area": 500,
+        "amenities": [
+            "Piscina",
+            "Jardin",
+            "Tanque de reserva 1.100L",
+            "Parqueo amplio"
+        ]
+    },
+    {
+        "id": 8,
+        "name": "Residencia de Lujo",
+        "location": "Santa Cruz",
+        "price": 1695000,
+        "image": "/images/apartamento-8.jpg",
+        "description": "Residencia de lujo con vistas al oceano pacifico.",
+        "bedrooms": 6,
+        "bathrooms": 4.5,
+        "area": 5014,
+        "amenities": [
+            "Piscina",
+            "Vista Panoramica",
+            "Balcon",
+            "Parqueo amplio"
+        ]
+    },
+    {
+        "id": 9,
+        "name": "Casa Mediterranea",
+        "location": "Santa Cruz",
+        "price": 1650000,
+        "image": "/images/apartamento-9.jpg",
+        "description": "Casa de inspiracion mediterranea, a 10 minutos del centro de Tamarindo.",
+        "bedrooms": 5,
+        "bathrooms": 5,
+        "area": 2000,
+        "amenities": [
+            "Piscina",
+            "Gimnasio",
+            "Estudio",
+            "Vista Panoramica",
+            "Bodega"
+        ]
+    },
+    {
+        "id": 10,
+        "name": "Residencia de Lujo",
+        "location": "Santa Cruz",
+        "price": 3250000,
+        "image": "/images/apartamento-10.jpg",
+        "description": "Casa Inteligente de dos plantas con terraza grande, cocina con muebles empotrados.",
+        "bedrooms": 7,
+        "bathrooms": 7.5,
+        "area": 2685,
+        "amenities": [
+            "Piscina",
+            "Gimnasio",
+            "Campo de Golf",
+            "Parqueo doble"
+        ]
+    },
+    {
+        "id": 11,
+        "name": "Casa",
+        "location": "Jaco",
+        "price": 370000,
+        "image": "/images/apartamento-11.jpg",
+        "description": "Casa de dos plantas de arquitectura contemporanea.",
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "area": 250,
+        "amenities": [
+            "Piscina",
+            "Gimnasio",
+            "Casa Club",
+            "Seguridad 24 horas",
+            "Parqueo doble"
+        ]
+    },
+    {
+        "id": 12,
+        "name": "Apartamentos",
+        "location": "Jaco",
+        "price": 1790000,
+        "image": "/images/apartamento-12.jpg",
+        "description": "14 apartamentos listos para empezar a generar ingresos.",
+        "bedrooms": 28,
+        "bathrooms": 28,
+        "area": 3460,
+        "amenities": [
+            "Piscina",
+            "A/C",
+            "Cerca de Playa",
+            "Parqueo amplio"
+        ]
+    },
+    {
+        "id": 13,
+        "name": "Casa Inteligente",
+        "location": "Jaco",
+        "price": 525000,
+        "image": "/images/apartamento-13.jpg",
+        "description": "Casa en condominio frente al mar con piscina privada.",
+        "bedrooms": 4,
+        "bathrooms": 3,
+        "area": 280,
+        "amenities": [
+            "Piscina",
+            "Balcon",
+            "Seguridad 24 horas",
+            "Parqueo doble"
+        ]
+    },
+    {
+        "id": 14,
+        "name": "Villa Lasai",
+        "location": "Cobano",
+        "price": 2200000,
+        "image": "/images/apartamento-14.jpg",
+        "description": "Refugio de lujo en las colinas de Calle Buenos Aires.",
+        "bedrooms": 3,
+        "bathrooms": 3,
+        "area": 1210,
+        "amenities": [
+            "Piscina",
+            "Privacidad",
+            "Vista Panoramica"
+        ]
+    },
+    {
+        "id": 15,
+        "name": "Villa Tropical",
+        "location": "Cobano",
+        "price": 1850000,
+        "image": "/images/apartamento-15.jpg",
+        "description": "Villa de lujo en Santa Teresa con vistas panoramicas.",
+        "bedrooms": 3,
+        "bathrooms": 3,
+        "area": 1038,
+        "amenities": [
+            "Piscina",
+            "Gimnasio",
+            "Casa Club",
+            "Seguridad 24 horas",
+            "Parqueo doble"
+        ]
+    },
+    {
+        "id": 16,
+        "name": "Casa",
+        "location": "Cobano",
+        "price": 750000,
+        "image": "/images/apartamento-16.jpg",
+        "description": "Casa de lujo en Santa Teresa a pasos de la playa.",
+        "bedrooms": 4,
+        "bathrooms": 4.5,
+        "area": 444,
+        "amenities": [
+            "Piscina",
+            "Jardin",
+            "Seguridad 24 horas",
+            "Parqueo amplio"
+        ]
+    },
+    {
+        "id": 17,
+        "name": "Penthouse",
+        "location": "Jaco",
+        "price": 560000,
+        "image": "/images/apartamento-17.jpg",
+        "description": "Casa Inteligente de dos plantas con terraza grande, cocina con muebles empotrados.",
+        "bedrooms": 2,
+        "bathrooms": 2,
+        "area": 182,
+        "amenities": [
+            "Piscina",
+            "Gimnasio",
+            "Casa Club",
+            "Seguridad 24 horas",
+            "Parqueo doble"
+        ]
+    },
+    {
+        "id": 18,
+        "name": "Villa",
+        "location": "Jaco",
+        "price": 1450000,
+        "image": "/images/apartamento-18.jpg",
+        "description": "Villa en venta en Jaco frente al mar con piscina privada.",
+        "bedrooms": 5,
+        "bathrooms": 5,
+        "area": 537,
+        "amenities": [
+            "Piscina",
+            "Terraza",
+            "Casa Club",
+            "Seguridad 24 horas",
+            "Parqueo triple"
+        ]
+    },
+    {
+        "id": 19,
+        "name": "Piso 19",
+        "location": "Jaco",
+        "price": 312000,
+        "image": "/images/apartamento-19.jpg",
+        "description": "Viva en las altura de Jaco en moderno apartamento con vista espectacular.",
+        "bedrooms": 2,
+        "bathrooms": 2,
+        "area": 104,
+        "amenities": [
+            "Piscina",
+            "Gimnasio",
+            "Seguridad 24 horas",
+            "Parqueo"
+        ]
+    },
+    {
+        "id": 20,
+        "name": "Casa de Lujo",
+        "location": "Escazú",
+        "price": 475000,
+        "image": "/images/apartamento-20.jpg",
+        "description": "Casa de lujo en playa Bejuco a pasos del mar.",
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "area": 330,
+        "amenities": [
+            "Piscina",
+            "Terraza",
+            "Jardin",
+            "Parqueo doble"
+        ]
+    }
+]
