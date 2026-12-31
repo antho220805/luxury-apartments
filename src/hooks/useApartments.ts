@@ -15,7 +15,7 @@ export function useApartments(): UseApartmentsResult {
     useEffect(() => {
         const loadApartments = async () => {
             try {
-                const response = await fetch('/data/Apartments.json');
+                const response = await fetch('/data/apartments.json');
 
                 if (!response.ok) {
                     throw new Error('Respuesta no valida al servidor');
